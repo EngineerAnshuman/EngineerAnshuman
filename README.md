@@ -1,4 +1,10 @@
-## Hi there 👋
+
+Anshuman Sen, CEng | FIMarEST | FRINA | FIE
+
+Systems Reliability & Mission Assurance Engineer | Los Angeles, CA
+Senior engineering leader with 25+ years of experience directing high-consequence, safety-critical propulsion, high-voltage power distribution, and redundant fault-tolerant systems. Recognized as a U.S. EB-1A Individual of Extraordinary Ability in the Sciences and Chartered Engineer (UK Engineering Council / Nevada PE Pending).
+Currently completing an MSc in Engineering (Systems & Reliability) at the University of Plymouth, focused on transferring AS9145 APQP, NASA-aligned FMECA (GSFC-HDBK-8004), and Verification & Validation (V&V) frameworks into closed-loop power and thruster networks.
+Core Technical Focus: Python (NumPy, SciPy, Pandas, Matplotlib) • Weibull Life-Data Modeling • Monte Carlo RBD Simulation • NASA-Aligned FMECA • Automated V&V Testing (pytest)
 
 <!--
 **EngineerAnshuman/EngineerAnshuman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
